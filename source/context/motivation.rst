@@ -109,57 +109,126 @@ question before.
 A Pattern of Disruption? Or Yet Another Disruption?
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Every generation of programmers has faced a tool that was supposed to make
-programming knowledge unnecessary.  Each time, the same anxiety arose, and
-each time, the answer turned out to be the same.
+Every generation of programmers has faced a disruption.  Some new tools were
+supposed to make programming knowledge unnecessary; other new ideas were
+dismissed as too slow, too specialized, or unlikely ever to work.  Again and
+again, the skeptics underestimated both the technology and the continuing
+need to understand it.
 
-**The calculator** (1970s) was going to end mathematical thinking.  Instead
-it shifted emphasis toward understanding *when* and *why* to compute, not
-just how to execute arithmetic by hand.  Mathematical literacy became more
-important, not less.
-
-**High-level languages and compilers** threatened assembly programmers who
-feared no one would understand machines anymore.  The field grew enormously,
-and the programmers who understood what compilers were doing remained the
+**High-level languages and compilers** (1950s–1960s).  *The doubt:* No
+one would understand machines anymore, and compiled code would not match
+hand-written assembly.  *What happened:* The field grew enormously, and
+the programmers who understood what compilers were doing remained the
 most effective ones.
 
-**The Web and search engines** (1990s) raised the question: why memorize
-anything if you can look it up?  Yet expertise still determined who asked
-the right questions and who could evaluate the answers returned.
+**Electronic calculators** (1970s).  *The doubt:* Mathematical thinking
+would come to an end.  *What happened:* Emphasis shifted toward
+understanding *when* and *why* to compute, not just how to do arithmetic
+by hand.  Mathematical literacy became more important, not less.
 
-**Wikipedia** made encyclopedic knowledge freely available overnight.  The
-concern was that students would stop learning facts.  What actually happened
-is that background knowledge became *more* important, not less — because
-you need a mental framework to know which article to look for, whether to
-trust it, and what it means in context.
+**Relational databases and SQL** (1970s–1980s).  *The doubt:*
+Declarative queries would never be as efficient as navigating data
+structures directly.  *What happened:* Relational databases became
+foundational to enterprise computing, and they matter more than ever.
+They are also exciting to study, because they combine in-core and
+out-of-core techniques.
 
-**Blogs, tutorials, and documentation sites** made it easy to find
-step-by-step guides for nearly any programming task.  Assembling working
-code from online examples became a normal part of practice.  It still
-required judgment about which example was relevant, correct, and secure.
+**Object-oriented programming** (late 1980s).  *The doubt:* It would
+never be efficient enough, since dynamic dispatch incurred too much
+overhead for the CPUs of the time.  *What happened:* Its ideas became
+commonplace, even in languages that lack classes.
 
-**Text messaging and mobile autocorrect** were supposed to ruin writing.
-People still need to communicate clearly; the tool changed the mechanics
-but not the underlying need for coherent thought.
+**CASE tools and automated code generation** (circa 1991).  *The doubt:*
+Round-trip engineering would never work.  *What happened:* These tools
+worked quite well in many domains, especially database applications.
+LLMs are now revisiting many of their ideas and are, in effect, a
+realization of CASE.
 
-**Stack Overflow and copy-paste programming** (2000s–present) normalized
-finding a working code snippet and dropping it into a project.  This has
-always carried the same risk: using something you do not understand.
-Experienced engineers learned to read every line before committing it;
-less experienced ones accumulated technical debt and security holes.
+**Multithreading and parallel processing** (1990s).  *The doubt:* These
+were specialized topics, to be reserved for advanced or graduate
+courses.  *What happened:* Parallelism became part of everyday
+computing, and everyone now loves general-purpose GPUs for AI.  Yet
+despite educational initiatives such as EduPar, these topics remain
+underrepresented in undergraduate curricula.
 
-**GitHub Copilot and AI code completion** (early 2020s) accelerated this
-further, generating whole functions from a comment.  The same debate
-re-emerged, louder.
+**Commodity cluster computing** (1990s).  *The doubt:* Inexpensive
+computers connected by a network would never compete with purpose-built
+supercomputers.  *What happened:* Clusters fundamentally transformed
+high-performance computing.  They are also a major building block of the
+Cloud, including AI data centers, which are heterogeneous computing
+clusters by any other name.
 
-**Generative AI** (now) is the latest step in this progression — not a
-break from it.  The crucial difference is *velocity*.  AI does not
-introduce a new kind of risk; it raises the speed at which copy-paste
-culture operates and makes the output look more authoritative because it
-is more fluent and more tailored.  A Stack Overflow snippet can be traced
-to a source you can read and critique.  AI output arrives without
-provenance, confident in tone, and wrong in ways that are harder to spot
-precisely because the surface looks so clean.
+**Open-source software** (1990s).  *The doubt:* Volunteers could not
+produce software of professional quality, and nobody would be
+accountable for maintaining it.  *What happened:* Most of the world's
+critical computing infrastructure came to depend on it.
+
+**The Web and search engines** (1990s).  *The doubt:* There would be no
+reason to learn anything that you could look up.  *What happened:*
+Expertise still determined who asked the right questions and who could
+evaluate the answers returned.
+
+**Java and managed runtimes** (1995–2000).  *The doubt:* Bytecode and
+garbage collection would never be efficient enough for serious
+applications.  *What happened:* Advances in runtime systems and
+just-in-time compilation largely changed that conversation.  Newer
+languages build on the safety Java brought to the mainstream: Go keeps
+garbage collection, while Rust achieves memory safety without a virtual
+machine or garbage collector, using ownership and borrowing.
+
+**Text messaging and autocorrect** (2000s).  *The doubt:* They would
+ruin writing.  *What happened:* The tools changed the mechanics, but
+people still need to communicate clearly and think coherently.
+
+**Wikipedia** (2000s).  *The doubt:* An encyclopedia that anyone can
+edit would never be accurate, and students would stop learning facts.
+*What happened:* It became one of the world's most widely used knowledge
+resources, an important source of training data for AI, and often the
+only place to find information on some foundational and cultural topics.
+Background knowledge became *more* important, because you need it to
+judge what you read.
+
+**Python and dynamically typed languages** (2000s).  *The doubt:* These
+were scripting languages, not "performant", unfit for "serious" software
+development, and a poor way to learn programming.  *What happened:*
+Python became central to scientific computing, data science, AI, and
+introductory computing education.  It is the lingua franca of AI and
+might be the language LLMs understand best.  R and MATLAB occupy a
+similar space outside computer science.
+
+**Blogs, tutorials, and documentation sites** (2000s).  *The doubt:*
+Programming would be reduced to assembling examples found online.  *What
+happened:* Borrowing from examples became a normal part of practice, but
+it still required judgment about which example was relevant, correct,
+and secure.
+
+**Cloud computing** (2006–2010).  *The doubt:* No serious organization
+would entrust its data and computation to someone else's computers.
+*What happened:* Organizations of every kind did (think of Loyola and
+Office 365), and the way we develop, deploy, and operate software was
+fundamentally transformed.
+
+**Stack Overflow and copy-paste programming** (2008–present).  *The
+doubt:* Programmers would use code they did not understand.  *What
+happened:* That risk proved real.  Experienced engineers learned to read
+every line before committing it; less experienced ones accumulated
+technical debt and security holes.
+
+**AI code completion** (early 2020s).  *The doubt:* Tools such as GitHub
+Copilot, which can generate whole functions from a comment, would leave
+programmers with little to do.  *What happened:* The same debate
+re-emerged, louder, while the need to review what was generated
+remained.
+
+**Generative AI** (now).  *The doubt:* If AI can write programs, there
+is no reason to learn to program.  *What happened:* The story is still
+unfolding, but we see a step in this progression, not a break from it.
+The crucial difference is *velocity*.  AI raises the speed at which
+copy-paste culture operates and makes the output look more
+authoritative.  A Stack Overflow snippet can be traced to a source you
+can read and critique.  AI output often arrives without provenance,
+confident in tone, and wrong in ways that are harder to spot because the
+surface looks so clean.
 
 Each disruption raised the floor — routine tasks got automated — and raised
 the bar for what counts as meaningful human contribution.  Deep knowledge
@@ -263,7 +332,10 @@ Formal specification languages would compile directly to running systems.
 The vision was that the drudgery of coding would be automated away,
 freeing engineers to think at a higher level.
 
-It largely did not work — not because the vision was wrong, but because
+The full vision was only partly realized.  CASE tools and code generators
+worked quite well in many domains, especially database applications, but
+they did not become a general way to build software.  The reason was not
+that the vision was wrong; it was that
 the hard part of building software was never the typing.  It was knowing
 what to build, expressing requirements with enough precision that the gap
 between intent and implementation could be closed, and recognising when
