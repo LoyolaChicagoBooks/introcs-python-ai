@@ -109,134 +109,166 @@ question before.
 A Pattern of Disruption? Or Yet Another Disruption?
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Every generation of programmers has faced a disruption.  Some new tools were
-supposed to make programming knowledge unnecessary; other new ideas were
-dismissed as too slow, too specialized, or unlikely ever to work.  Again and
-again, the skeptics underestimated both the technology and the continuing
-need to understand it.
+.. note::
 
-**High-level languages and compilers** (1950s–1960s).  *The doubt:* No
-one would understand machines anymore, and compiled code would not match
-hand-written assembly.  *What happened:* The field grew enormously, and
-the programmers who understood what compilers were doing remained the
-most effective ones.
+   Some of the views in this section are my own, and I want to say so
+   plainly.  My career in computing goes back to my teenage years, and over
+   that time I have watched many technologies and ideas come and go.  What
+   follows are my recollections of the concerns I heard along the way, not
+   cited positions, and the judgments about how they turned out come from
+   that experience.
 
-**Electronic calculators** (1970s).  *The doubt:* Mathematical thinking
-would come to an end.  *What happened:* Emphasis shifted toward
-understanding *when* and *why* to compute, not just how to do arithmetic
-by hand.  Mathematical literacy became more important, not less.
+   — George K. Thiruvathukal
 
-**Relational databases and SQL** (1970s–1980s).  *The doubt:*
-Declarative queries would never be as efficient as navigating data
-structures directly.  *What happened:* Relational databases became
-foundational to enterprise computing, and they matter more than ever.
-They are also exciting to study, because they combine in-core and
-out-of-core techniques.
+In my experience, many people argued in one form or another that each of
+the following would not work, would not perform, or would make real
+understanding unnecessary.  Some of these technologies were meant to
+replace programming knowledge; others were simply doubted.  Over and
+over, the doubts underestimated both the technology and the continuing
+need to understand it.  I describe each concern below in the same way:
+first the concern, then what happened.
 
-**Object-oriented programming** (late 1980s).  *The doubt:* It would
-never be efficient enough, since dynamic dispatch incurred too much
-overhead for the CPUs of the time.  *What happened:* Its ideas became
-commonplace, even in languages that lack classes.
+Languages, tools, and systems
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**CASE tools and automated code generation** (circa 1991).  *The doubt:*
-Round-trip engineering would never work.  *What happened:* These tools
-worked quite well in many domains, especially database applications.
-LLMs are now revisiting many of their ideas and are, in effect, a
-realization of CASE.
+**High-level languages and compilers** (1950s–1960s).  Some feared that
+no one would understand machines anymore, and that compiled code would
+not match hand-written assembly.  The field grew enormously, and the
+programmers who understood what compilers were doing remained among the
+most effective.
 
-**Multithreading and parallel processing** (1990s).  *The doubt:* These
-were specialized topics, to be reserved for advanced or graduate
-courses.  *What happened:* Parallelism became part of everyday
-computing, and everyone now loves general-purpose GPUs for AI.  Yet
-despite educational initiatives such as EduPar, these topics remain
-underrepresented in undergraduate curricula.
+**Relational databases and SQL** (1970s–1980s).  There was doubt that
+declarative queries could be as efficient as navigating data structures
+directly.  Relational databases became foundational to enterprise
+computing, and they matter more than ever.  They are also exciting to
+study, because they combine in-core and out-of-core techniques.
 
-**Commodity cluster computing** (1990s).  *The doubt:* Inexpensive
-computers connected by a network would never compete with purpose-built
-supercomputers.  *What happened:* Clusters fundamentally transformed
-high-performance computing.  They are also a major building block of the
-Cloud, including AI data centers, which are heterogeneous computing
-clusters by any other name.
+**Object-oriented programming** (late 1980s).  Efficiency was the
+concern: dynamic dispatch seemed to cost too much for the CPUs of the
+time.  Its ideas became commonplace, even in languages that lack
+classes.
 
-**Open-source software** (1990s).  *The doubt:* Volunteers could not
-produce software of professional quality, and nobody would be
-accountable for maintaining it.  *What happened:* Most of the world's
-critical computing infrastructure came to depend on it.
+**CASE tools and automated code generation** (circa 1991).  Round-trip
+engineering, the thinking went, would not work.  These tools did work
+quite well in many domains, especially database applications, and LLMs
+are now revisiting many of their ideas.  We return to CASE later in this
+chapter.
 
-**The Web and search engines** (1990s).  *The doubt:* There would be no
-reason to learn anything that you could look up.  *What happened:*
-Expertise still determined who asked the right questions and who could
-evaluate the answers returned.
+**Multithreading and parallel processing** (1990s).  These were seen as
+specialized topics, best reserved for advanced or graduate courses.
+Parallelism became part of everyday computing, and everyone now loves
+general-purpose GPUs for AI.  Yet despite educational initiatives such
+as EduPar, these topics remain underrepresented in undergraduate
+curricula.
 
-**Java and managed runtimes** (1995–2000).  *The doubt:* Bytecode and
-garbage collection would never be efficient enough for serious
-applications.  *What happened:* Advances in runtime systems and
-just-in-time compilation largely changed that conversation.  Newer
-languages build on the safety Java brought to the mainstream: Go keeps
-garbage collection, while Rust achieves memory safety without a virtual
-machine or garbage collector, using ownership and borrowing.
+**Commodity cluster computing** (1990s).  Could inexpensive computers
+connected by a network ever compete with purpose-built supercomputers?
+Clusters transformed high-performance computing.  They are also a major
+building block of the Cloud, including AI data centers, which are
+heterogeneous computing clusters by any other name.
 
-**Text messaging and autocorrect** (2000s).  *The doubt:* They would
-ruin writing.  *What happened:* The tools changed the mechanics, but
+**Open-source software** (1990s).  There was concern that volunteers
+could not produce software of professional quality, and that nobody
+would be accountable for maintaining it.  Much of the world's critical
+computing infrastructure now depends on open-source software.
+
+**Java and managed runtimes** (1995–2000).  Would bytecode and garbage
+collection ever be efficient enough for serious applications?  Advances
+in runtime systems and just-in-time compilation largely changed that
+conversation.  Newer languages build on the safety Java brought to the
+mainstream: Go keeps garbage collection, while Rust achieves memory
+safety without a virtual machine or garbage collector, using ownership
+and borrowing.
+
+**Python and dynamically typed languages** (2000s).  These were seen as
+scripting languages: not "performant", unsuited to "serious" software
+development, and a poor way to learn programming.  Python became central
+to scientific computing, data science, AI, and introductory computing
+education.  It is the lingua franca of AI and might be the language LLMs
+understand best.  R and MATLAB occupy a similar space outside computer
+science.
+
+**Cloud computing** (2006–2010).  The expectation was that organizations
+would not entrust their data and computation to someone else's
+computers.  Organizations of every kind now do (think of Loyola and
+Office 365), and the way we develop, deploy, and operate software has
+been transformed.
+
+Knowledge and learning
+~~~~~~~~~~~~~~~~~~~~~~
+
+**Electronic calculators** (1970s).  Calculators, some feared, would end
+mathematical thinking.  Instead, emphasis shifted toward understanding
+*when* and *why* to compute, not just how to do arithmetic by hand.
+Mathematical literacy became more important, not less.
+
+**The Web and search engines** (1990s).  Why learn what you could look
+up?  Expertise still determined who asked the right questions and who
+could evaluate the answers returned.
+
+**Text messaging and autocorrect** (2000s).  Texting and autocorrect
+were expected to ruin writing.  The tools changed the mechanics, but
 people still need to communicate clearly and think coherently.  Now we
 have GPT, which goes well beyond fixing a typo: it can draft, rewrite,
 and polish whole messages and documents.  The need to know what you mean
 to say, and to judge whether the result says it, has only increased.
 
-**Wikipedia** (2000s).  *The doubt:* An encyclopedia that anyone can
-edit would never be accurate, and students would stop learning facts.
-*What happened:* It became one of the world's most widely used knowledge
+**Wikipedia** (2000s).  An encyclopedia anyone can edit seemed
+unreliable, and there was concern that students would stop learning
+facts.  It became one of the world's most widely used knowledge
 resources, an important source of training data for AI, and often the
 only place to find information on some foundational and cultural topics.
 Background knowledge became *more* important, because you need it to
 judge what you read.
 
-**Python and dynamically typed languages** (2000s).  *The doubt:* These
-were scripting languages, not "performant", unfit for "serious" software
-development, and a poor way to learn programming.  *What happened:*
-Python became central to scientific computing, data science, AI, and
-introductory computing education.  It is the lingua franca of AI and
-might be the language LLMs understand best.  R and MATLAB occupy a
-similar space outside computer science.
+**Blogs, tutorials, and documentation sites** (2000s).  Some worried
+that programming would be reduced to assembling examples found online.
+Borrowing from examples became a normal part of practice, but it still
+required judgment about which example was relevant, correct, and secure.
 
-**Blogs, tutorials, and documentation sites** (2000s).  *The doubt:*
-Programming would be reduced to assembling examples found online.  *What
-happened:* Borrowing from examples became a normal part of practice, but
-it still required judgment about which example was relevant, correct,
-and secure.
+**Stack Overflow and copy-paste programming** (2008–present).  The
+concern was that programmers would use code they did not understand, and
+that risk proved real.  Experienced engineers learned to read every line
+before committing it; less experienced ones accumulated technical debt
+and security holes.
 
-**Cloud computing** (2006–2010).  *The doubt:* No serious organization
-would entrust its data and computation to someone else's computers.
-*What happened:* Organizations of every kind did (think of Loyola and
-Office 365), and the way we develop, deploy, and operate software was
-fundamentally transformed.
+Artificial intelligence
+~~~~~~~~~~~~~~~~~~~~~~~
 
-**Stack Overflow and copy-paste programming** (2008–present).  *The
-doubt:* Programmers would use code they did not understand.  *What
-happened:* That risk proved real.  Experienced engineers learned to read
-every line before committing it; less experienced ones accumulated
-technical debt and security holes.
+**Symbolic logic and logic programming** (1970s–1980s).  Systems such as
+Prolog, and the expert systems built in that spirit, encoded knowledge
+as facts and rules and answered questions by logical inference.  They
+did not prove as fruitful as machine learning, which came to dominate AI
+because it could learn patterns from data instead of requiring rules to
+be written by hand.  The story may not be over.  There has been a wave
+of work on formal methods and theorem proving, including proofs that are
+themselves generated by AI and then checked by a proof assistant such as
+Lean.  A statistical model can be fluent and wrong, but a checked proof
+is either valid or it is not.  Pairing the two may be a promising path
+beyond purely statistical learning toward more precise inference, and
+the old ideas about logic, rules, and verification may be due for a
+comeback.
 
-**AI code completion with GPT** (early 2020s).  *The doubt:* Tools such
-as GitHub Copilot, built on GPT (Generative Pre-trained Transformer)
-models and able to generate whole functions from a comment, would leave
-programmers with little to do.  *What happened:* The same debate
-re-emerged, louder, while the need to review what was generated remained.
+**AI code completion with GPT** (early 2020s).  Tools such as GitHub
+Copilot, built on GPT (Generative Pre-trained Transformer) models and
+able to generate whole functions from a comment, seemed likely to leave
+programmers with little to do.  The same debate re-emerged, louder.
 
-**Agentic AI** (now).  *The doubt:* If AI can write programs, there is no
-reason to learn to program.  *What happened:* The story is still
+**Agentic AI** (now).  The question now is whether, if AI can write
+programs, there is any reason to learn to program.  The story is still
 unfolding.  Modern agentic workflows have incorporated many of Copilot's
 ideas and run with them.  Agents such as Claude Code, OpenAI Codex, and
 Google Antigravity, among others, now plan changes, edit many files, run
-tests, and iterate on the results, and they are the ones leading the way.
-We see a step in this progression, not a break from it.  The crucial
-difference is *velocity*.  AI raises the speed at which copy-paste
-culture operates and makes the output look more authoritative.  A Stack
-Overflow snippet can be traced to a source you can read and critique.  AI
-output often arrives without provenance, confident in tone, and wrong in
-ways that are harder to spot because the surface looks so clean.  The
-need to review what was generated has grown with the amount of code
-produced.
+tests, and iterate on the results, and they are the ones leading the
+way.
+
+Agentic AI is a step in this progression, not a break from it.  The
+crucial difference is *velocity*.  AI raises the speed at which
+copy-paste culture operates and makes the output look more
+authoritative.  A Stack Overflow snippet can be traced to a source you
+can read and critique.  AI output often arrives without provenance,
+confident in tone, and wrong in ways that are harder to spot because the
+surface looks so clean.
 
 Each disruption raised the floor — routine tasks got automated — and raised
 the bar for what counts as meaningful human contribution.  Deep knowledge
