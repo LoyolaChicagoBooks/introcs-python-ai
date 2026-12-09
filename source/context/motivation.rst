@@ -214,11 +214,15 @@ happened:* That risk proved real.  Experienced engineers learned to read
 every line before committing it; less experienced ones accumulated
 technical debt and security holes.
 
-**AI code completion** (early 2020s).  *The doubt:* Tools such as GitHub
-Copilot, which can generate whole functions from a comment, would leave
-programmers with little to do.  *What happened:* The same debate
-re-emerged, louder, while the need to review what was generated
-remained.
+**AI code completion and coding agents** (early 2020s).  *The doubt:*
+Tools such as GitHub Copilot, which could generate whole functions from a
+comment, would leave programmers with little to do.  *What happened:* The
+same debate re-emerged, louder.  Modern agentic workflows have since
+incorporated many of Copilot's ideas and run with them.  Agents such as
+Claude Code, OpenAI Codex, and Google Antigravity, among others, now plan
+changes, edit many files, run tests, and iterate on the results, and they
+are the ones leading the way.  The need to review what was generated has
+remained, and has grown with the amount of code produced.
 
 **Generative AI** (now).  *The doubt:* If AI can write programs, there
 is no reason to learn to program.  *What happened:* The story is still
