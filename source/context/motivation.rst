@@ -217,25 +217,26 @@ happened:* That risk proved real.  Experienced engineers learned to read
 every line before committing it; less experienced ones accumulated
 technical debt and security holes.
 
-**AI code completion and coding agents** (early 2020s).  *The doubt:*
-Tools such as GitHub Copilot, which could generate whole functions from a
-comment, would leave programmers with little to do.  *What happened:* The
-same debate re-emerged, louder.  Modern agentic workflows have since
-incorporated many of Copilot's ideas and run with them.  Agents such as
-Claude Code, OpenAI Codex, and Google Antigravity, among others, now plan
-changes, edit many files, run tests, and iterate on the results, and they
-are the ones leading the way.  The need to review what was generated has
-remained, and has grown with the amount of code produced.
+**AI code completion with GPT** (early 2020s).  *The doubt:* Tools such
+as GitHub Copilot, built on GPT (Generative Pre-trained Transformer)
+models and able to generate whole functions from a comment, would leave
+programmers with little to do.  *What happened:* The same debate
+re-emerged, louder, while the need to review what was generated remained.
 
-**Generative AI** (now).  *The doubt:* If AI can write programs, there
-is no reason to learn to program.  *What happened:* The story is still
-unfolding, but we see a step in this progression, not a break from it.
-The crucial difference is *velocity*.  AI raises the speed at which
-copy-paste culture operates and makes the output look more
-authoritative.  A Stack Overflow snippet can be traced to a source you
-can read and critique.  AI output often arrives without provenance,
-confident in tone, and wrong in ways that are harder to spot because the
-surface looks so clean.
+**Agentic AI** (now).  *The doubt:* If AI can write programs, there is no
+reason to learn to program.  *What happened:* The story is still
+unfolding.  Modern agentic workflows have incorporated many of Copilot's
+ideas and run with them.  Agents such as Claude Code, OpenAI Codex, and
+Google Antigravity, among others, now plan changes, edit many files, run
+tests, and iterate on the results, and they are the ones leading the way.
+We see a step in this progression, not a break from it.  The crucial
+difference is *velocity*.  AI raises the speed at which copy-paste
+culture operates and makes the output look more authoritative.  A Stack
+Overflow snippet can be traced to a source you can read and critique.  AI
+output often arrives without provenance, confident in tone, and wrong in
+ways that are harder to spot because the surface looks so clean.  The
+need to review what was generated has grown with the amount of code
+produced.
 
 Each disruption raised the floor — routine tasks got automated — and raised
 the bar for what counts as meaningful human contribution.  Deep knowledge
