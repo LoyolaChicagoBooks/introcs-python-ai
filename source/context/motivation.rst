@@ -109,6 +109,19 @@ question before.
 A Pattern of Disruption? Or Yet Another Disruption?
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. index:: pair: technology; disruption
+
+.. index:: compilers, relational databases, SQL,
+   object-oriented programming, dynamic dispatch, automated code generation,
+   multithreading, parallel processing, GPU, cluster computing,
+   open-source software, Java, garbage collection, managed runtimes, Rust, Go,
+   dynamically typed languages, cloud computing, calculators, search engines,
+   Wikipedia, Stack Overflow, copy-paste programming, autocorrect,
+   symbolic logic, logic programming, Prolog, expert systems, machine learning,
+   formal methods, theorem proving, proof assistant, Lean, GPT, GitHub Copilot,
+   large language models, agentic AI, coding agents, Claude Code,
+   OpenAI Codex, Google Antigravity
+
 .. note::
 
    Some of the views in this section are my own, and I want to say so
