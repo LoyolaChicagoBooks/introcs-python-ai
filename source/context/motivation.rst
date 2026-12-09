@@ -178,7 +178,10 @@ machine or garbage collector, using ownership and borrowing.
 
 **Text messaging and autocorrect** (2000s).  *The doubt:* They would
 ruin writing.  *What happened:* The tools changed the mechanics, but
-people still need to communicate clearly and think coherently.
+people still need to communicate clearly and think coherently.  Now we
+have GPT, which goes well beyond fixing a typo: it can draft, rewrite,
+and polish whole messages and documents.  The need to know what you mean
+to say, and to judge whether the result says it, has only increased.
 
 **Wikipedia** (2000s).  *The doubt:* An encyclopedia that anyone can
 edit would never be accurate, and students would stop learning facts.
